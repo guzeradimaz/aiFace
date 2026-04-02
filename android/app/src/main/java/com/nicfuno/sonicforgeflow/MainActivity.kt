@@ -1,4 +1,4 @@
-package com.aiface
+package com.nicfuno.sonicforgeflow
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

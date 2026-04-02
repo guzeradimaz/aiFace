@@ -1,0 +1,99 @@
+{
+  "editor": {
+    "title": "AI Редактор",
+    "subtitle": "Преобразите фото с помощью AI",
+    "pickGallery": "Галерея",
+    "pickCamera": "Камера",
+    "pickFiles": "Файлы",
+    "fromPhotos": "Из фото",
+    "takePhoto": "Сделать фото",
+    "fromStorage": "Из хранилища",
+    "change": "Изменить",
+    "aiEnhanced": "AI Обработка",
+    "tools": "Инструменты",
+    "removeBg": "Убрать фон",
+    "removingBg": "Удаление фона...",
+    "presets": "Пресеты",
+    "customPrompt": "Свой промпт",
+    "promptPlaceholder": "Опишите, как обработать фото...",
+    "applyEdit": "Применить AI",
+    "applyEditRemaining": "Применить AI (осталось {{count}})",
+    "saveToGallery": "Сохранить в галерею",
+    "saved": "Сохранено",
+    "photoSaved": "Фото добавлено в галерею",
+    "newEdit": "Новое фото",
+    "watchAdForEdit": "Смотреть рекламу за +1",
+    "dailyLimitReached": "Лимит исчерпан",
+    "dailyLimitMsg": "Вы использовали все 3 бесплатных правки сегодня",
+    "status": {
+      "uploading": "Загрузка...",
+      "waiting": "Ожидание в очереди...",
+      "queuing": "В очереди...",
+      "generating": "AI обрабатывает фото...",
+      "success": "Готово!",
+      "fail": "Ошибка"
+    },
+    "errors": {
+      "noImage": "Нет фото",
+      "noImageMsg": "Сначала выберите фото",
+      "noPrompt": "Нет промпта",
+      "noPromptMsg": "Выберите пресет или введите промпт",
+      "pickFailed": "Не удалось выбрать фото",
+      "processFailed": "Обработка не удалась",
+      "saveFailed": "Не удалось сохранить"
+    },
+    "presetLabels": {
+      "smoothSkin": "Гладкая кожа",
+      "enhanceEyes": "Улучшить глаза",
+      "makeup": "Макияж",
+      "slimFace": "Овал лица",
+      "whiteTeeth": "Белые зубы",
+      "antiAge": "Анти-возраст",
+      "blondeHair": "Блонд",
+      "redHair": "Рыжие волосы",
+      "glamour": "Гламур",
+      "sunTan": "Загар"
+    }
+  },
+  "gallery": {
+    "title": "Галерея",
+    "photos": "{{count}} фото",
+    "noPhotos": "Фото пока нет",
+    "editAppearHere": "Обработанные фото появятся здесь",
+    "back": "Назад",
+    "delete": "Удалить",
+    "deleteTitle": "Удалить фото",
+    "deleteMsg": "Удалить это фото из галереи?",
+    "cancel": "Отмена",
+    "edited": "Обработка",
+    "original": "Оригинал",
+    "prompt": "Промпт",
+    "date": "Дата"
+  },
+  "paywall": {
+    "title": "AI Face Pro",
+    "subtitle": "Безлимит. Без рекламы. Премиум функции.",
+    "features": {
+      "unlimitedEdits": "Безлимитные AI-правки",
+      "allPresets": "Все премиум пресеты",
+      "bgRemoval": "Удаление фона",
+      "noAds": "Без рекламы",
+      "highRes": "Экспорт в высоком качестве"
+    },
+    "weekly": "Неделя",
+    "monthly": "Месяц",
+    "bestValue": "ВЫГОДНО",
+    "subscribe": "Подписаться",
+    "startTrial": "Начать бесплатный период",
+    "restore": "Восстановить покупки",
+    "cancel": "Отмена в любой момент",
+    "terms": "Условия",
+    "privacy": "Политика"
+  },
+  "common": {
+    "error": "Ошибка",
+    "ok": "OK",
+    "close": "Закрыть",
+    "pro": "PRO"
+  }
+}

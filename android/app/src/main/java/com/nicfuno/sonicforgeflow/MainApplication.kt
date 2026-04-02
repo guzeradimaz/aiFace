@@ -1,4 +1,4 @@
-package com.aiface
+package com.nicfuno.sonicforgeflow
 
 import android.app.Application
 import com.facebook.react.PackageList

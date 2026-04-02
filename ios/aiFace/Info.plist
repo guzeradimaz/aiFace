@@ -56,5 +56,20 @@
 	</array>
 	<key>UIViewControllerBasedStatusBarAppearance</key>
 	<false/>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>We use this to provide personalized ads and improve your experience</string>
+	<key>NSCameraUsageDescription</key>
+	<string>We need camera access to take photos for AI editing</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>We need photo library access to select photos for AI editing</string>
+	<key>GADApplicationIdentifier</key>
+	<string>ca-app-pub-3940256099942544~3347511713</string>
+	<key>SKAdNetworkItems</key>
+	<array>
+		<dict>
+			<key>SKAdNetworkIdentifier</key>
+			<string>cstr6suwn9.skadnetwork</string>
+		</dict>
+	</array>
 </dict>
 </plist>

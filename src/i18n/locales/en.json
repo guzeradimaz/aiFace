@@ -1,0 +1,99 @@
+{
+  "editor": {
+    "title": "AI Editor",
+    "subtitle": "Transform your photos with AI",
+    "pickGallery": "Gallery",
+    "pickCamera": "Camera",
+    "pickFiles": "Files",
+    "fromPhotos": "From photos",
+    "takePhoto": "Take a photo",
+    "fromStorage": "From storage",
+    "change": "Change",
+    "aiEnhanced": "AI Enhanced",
+    "tools": "Tools",
+    "removeBg": "Remove BG",
+    "removingBg": "Removing background...",
+    "presets": "Presets",
+    "customPrompt": "Custom Prompt",
+    "promptPlaceholder": "Describe how to edit the photo...",
+    "applyEdit": "Apply AI Edit",
+    "applyEditRemaining": "Apply AI Edit ({{count}} left)",
+    "saveToGallery": "Save to Gallery",
+    "saved": "Saved",
+    "photoSaved": "Photo added to gallery",
+    "newEdit": "New Edit",
+    "watchAdForEdit": "Watch Ad for +1 Edit",
+    "dailyLimitReached": "Daily Limit Reached",
+    "dailyLimitMsg": "You've used all 3 free edits today",
+    "status": {
+      "uploading": "Uploading...",
+      "waiting": "Waiting in queue...",
+      "queuing": "Queued...",
+      "generating": "AI is working its magic...",
+      "success": "Done!",
+      "fail": "Failed"
+    },
+    "errors": {
+      "noImage": "No image",
+      "noImageMsg": "Please select an image first",
+      "noPrompt": "No prompt",
+      "noPromptMsg": "Select a preset or enter a custom prompt",
+      "pickFailed": "Failed to pick image",
+      "processFailed": "Processing failed",
+      "saveFailed": "Failed to save"
+    },
+    "presetLabels": {
+      "smoothSkin": "Smooth Skin",
+      "enhanceEyes": "Enhance Eyes",
+      "makeup": "Makeup",
+      "slimFace": "Slim Face",
+      "whiteTeeth": "White Teeth",
+      "antiAge": "Anti-Age",
+      "blondeHair": "Blonde Hair",
+      "redHair": "Red Hair",
+      "glamour": "Glamour",
+      "sunTan": "Sun Tan"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "photos": "{{count}} photos",
+    "noPhotos": "No photos yet",
+    "editAppearHere": "Your AI edits will appear here",
+    "back": "Back",
+    "delete": "Delete",
+    "deleteTitle": "Delete Photo",
+    "deleteMsg": "Remove this photo from gallery?",
+    "cancel": "Cancel",
+    "edited": "Edited",
+    "original": "Original",
+    "prompt": "Prompt",
+    "date": "Date"
+  },
+  "paywall": {
+    "title": "Unlock AI Face Pro",
+    "subtitle": "Unlimited edits. No ads. Premium features.",
+    "features": {
+      "unlimitedEdits": "Unlimited AI edits",
+      "allPresets": "All premium presets",
+      "bgRemoval": "Background removal",
+      "noAds": "No advertisements",
+      "highRes": "High-res export"
+    },
+    "weekly": "Weekly",
+    "monthly": "Monthly",
+    "bestValue": "BEST VALUE",
+    "subscribe": "Subscribe",
+    "startTrial": "Start Free Trial",
+    "restore": "Restore Purchases",
+    "cancel": "Cancel anytime",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
+  "common": {
+    "error": "Error",
+    "ok": "OK",
+    "close": "Close",
+    "pro": "PRO"
+  }
+}
